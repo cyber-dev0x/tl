@@ -2,7 +2,7 @@
 
 import { useRef, useEffect, useState } from "react";
 
-const GITHUB_URL = "https://github.com/cyber-dev0x/truthlens";
+const GITHUB_URL = "https://github.com/cyber-dev0x/tl";
 
 export default function CTA() {
   const [visible, setVisible] = useState(false);

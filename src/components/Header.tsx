@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 
-const GITHUB_URL = "https://github.com/cyber-dev0x/truthlens";
+const GITHUB_URL = "https://github.com/cyber-dev0x/tl";
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
